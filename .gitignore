@@ -1,0 +1,63 @@
+# Environnement virtuel
+env_pokemon_ia/
+venv/
+ENV/
+env/
+
+# Datasets
+dataset/
+dataset_final/
+
+# Checkpoints et modèles
+checkpoints_*/
+*.keras
+*.h5
+*.pkl
+*.pth
+
+# Fichiers Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Fichiers Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Historiques et logs
+*.log
+.history/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+.tmp/
